@@ -1,0 +1,12 @@
+
+theme = Everforest Dark Hard
+
+cursor-style = block
+
+background-opacity = 0.75
+
+quit-after-last-window-closed = true
+quit-after-last-window-closed-delay = 5m
+
+shell-integration-features = ssh-env
+
